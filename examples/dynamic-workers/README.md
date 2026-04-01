@@ -6,9 +6,14 @@ Demonstrates [Dynamic Worker Loaders](https://developers.cloudflare.com/workers/
 
 ## Get started
 
+This example is part of the [`cloudflare/agents`](https://github.com/cloudflare/agents) monorepo. It relies on workspace packages (including a shared `tsconfig`) that are only available when working within the monorepo. Cloning this directory in isolation will not work as expected.
+
 ```sh
-npm install   # from the repo root
-npm start     # from this directory
+git clone https://github.com/cloudflare/agents
+cd agents
+npm install          # install from the repo root to set up workspaces
+cd examples/dynamic-workers
+npm start
 ```
 
 ## How it works
